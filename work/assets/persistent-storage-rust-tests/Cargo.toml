@@ -1,0 +1,11 @@
+[package]
+name = "persistent-storage-rust-test-template"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "storage_rust"
+path = "src/lib.rs"
+
+[dependencies]
+tempfile = "3"
