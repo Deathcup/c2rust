@@ -1,0 +1,17 @@
+[package]
+name = "flashDB_rust"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "flashdb_rust"
+path = "src/lib.rs"
+
+[[bin]]
+name = "flashDB_rust"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+tempfile = "3"

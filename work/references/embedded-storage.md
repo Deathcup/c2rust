@@ -91,6 +91,8 @@ If a weak model struggles, implement exactly this API first. Add lower-level C-c
 - Make time ranges inclusive at both ends when the C iterator includes endpoints.
 - Treat status updates as record mutations and flush immediately.
 - Keep deleted time-log records queryable by `Deleted` status unless tests require physical removal.
+- For translated benchmarks and stress tests, set sector size, sector count, maximum database size, blob size, and rollover policy to match the C benchmark before running. A correct implementation can otherwise fail with `SavedFull` simply because the Rust harness kept a smaller default capacity.
+- When the scoring guide counts C test-case consistency, keep Rust test names close to the C scenario names and cover initialization/deinitialization, control settings, GC-like compaction behavior, scale-up, reboot persistence, sector-boundary time queries, and issue-regression cases even if the Rust implementation uses a simpler storage model.
 
 ## Final Honesty Check
 
